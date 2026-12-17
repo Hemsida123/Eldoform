@@ -1,0 +1,92 @@
+{
+  "domain": "https://www.eldoform.se",
+  "retrieved": "2026-12-17",
+  "assets": [
+    {
+      "url": "https://www.eldoform.se/wp-content/uploads/2026/08/eldoform-svart-logga.png",
+      "role": "logo",
+      "alt": "",
+      "file": "00-logo.webp",
+      "key": "eldoform"
+    },
+    {
+      "url": "https://www.eldoform.se/wp-content/uploads/2025/06/Metalfire_Showroom_FeuerLoft_2-4-scaled.jpg",
+      "role": "hero",
+      "alt": "Eldstad ur Eldoforms inspirationsmaterial",
+      "file": "01-hero.webp",
+      "key": "eldoform"
+    },
+    {
+      "url": "https://www.eldoform.se/wp-content/uploads/2026/08/Anemon.jpg",
+      "role": "photo",
+      "alt": "MetalFire Anemone",
+      "file": "02-photo.webp",
+      "key": "eldoform"
+    },
+    {
+      "url": "https://www.eldoform.se/wp-content/uploads/2026/08/Avenue.jpg",
+      "role": "photo",
+      "alt": "MetalFire Avenue",
+      "file": "03-photo.webp",
+      "key": "eldoform"
+    },
+    {
+      "url": "https://www.eldoform.se/wp-content/uploads/2026/08/Optimum-rotated-e1787669650146.jpg",
+      "role": "photo",
+      "alt": "MetalFire Optimum",
+      "file": "04-photo.webp",
+      "key": "eldoform"
+    },
+    {
+      "url": "https://www.eldoform.se/wp-content/uploads/2026/08/Ultime.jpg.jpg",
+      "role": "photo",
+      "alt": "MetalFire Ultime",
+      "file": "05-photo.webp",
+      "key": "eldoform"
+    },
+    {
+      "url": "https://www.eldoform.se/wp-content/uploads/2026/08/Universal.jpg",
+      "role": "photo",
+      "alt": "MetalFire Universal",
+      "file": "06-photo.webp",
+      "key": "eldoform"
+    },
+    {
+      "url": "https://www.eldoform.se/wp-content/uploads/2026/08/Urban.jpg.jpg",
+      "role": "photo",
+      "alt": "MetalFire Urban",
+      "file": "07-photo.webp",
+      "key": "eldoform"
+    },
+    {
+      "url": "https://www.eldoform.se/wp-content/uploads/2026/08/Box-20.jpg",
+      "role": "photo",
+      "alt": "Barbas Box 20",
+      "file": "08-photo.webp",
+      "key": "eldoform"
+    },
+    {
+      "url": "https://www.eldoform.se/wp-content/uploads/2026/08/Om-oss-Preview-A.jpg",
+      "role": "photo",
+      "alt": "Om Eldoform",
+      "file": "09-photo.webp",
+      "key": "eldoform"
+    }
+  ],
+  "rating": [
+    5.0,
+    1,
+    "ChIJtTGBPb2dX0YRRL41acEZkvg"
+  ],
+  "trustpilot": null,
+  "reco": {
+    "score": "5,0",
+    "count": 2,
+    "url": "https://www.reco.se/eldoform-sverige-ab",
+    "quote": "Kändes tryggt genom hela processen.",
+    "by": "Erik Sven D",
+    "date": "3 april 2024"
+  },
+  "quotes_source": null,
+  "video": null
+}
